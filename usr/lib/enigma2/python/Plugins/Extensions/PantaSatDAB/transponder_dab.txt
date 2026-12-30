@@ -1,0 +1,58 @@
+# =====================================================================================================
+# PantaSat DAB - transponder_dab.txt
+# EN: Frequencies the plugin can tune and scan (created in the channel list when the plugin opens).
+#     One frequency per line:  satellite  frequency  polarisation  symbol_rate  [S|S2]  [ISn]  [GOLDcode|ROOTcode]
+#     S = DVB-S, S2 = DVB-S2 (default). ISn = multistream (MIS) stream ID. Text after # is a note.
+#     Frequencies that also appear in radio_ip.txt are named "MPE", the others "DAB".
+#     If the transponder is already in the channel list, its exact parameters are used.
+#     A frequency up to +-4 MHz away counts as the same transponder. Order: west to east.
+#     No restart needed after editing: just open the plugin again.
+# IT: Frequenze che il plugin puo' sintonizzare e scansionare (create nella lista canali all'apertura del plugin).
+#     Una frequenza per riga:  satellite  frequenza  polarita  symbol_rate  [S|S2]  [ISn]  [GOLDcodice|ROOTcodice]
+#     S = DVB-S, S2 = DVB-S2 (predefinito). ISn = stream MIS. Dopo # una nota.
+#     Le frequenze presenti anche in radio_ip.txt si chiamano "MPE", le altre "DAB".
+#     Se il transponder c'e' gia' nella lista canali si usano i suoi parametri esatti.
+#     Una frequenza entro +-4 MHz vale come lo stesso transponder. Ordine: da ovest a est.
+#     Dopo una modifica non serve riavviare: basta riaprire il plugin.
+# =====================================================================================================
+
+# ---- 30.0W Hispasat (radio IP) ----
+30.0W 12530 V 1041                       # Media Capital (5 radio IP)
+30.0W 12520.701 V 512                    # SAPO (3 radio IP)
+
+# ---- 5.0W Eutelsat 5 West B ----
+5.0W 11460 H 5780                        # Metropolitain 1 e 2 (EDI)
+5.0W 12564 V 35300 IS11 GOLD131070       # DAB+ RAI (ETI-NA)
+5.0W 12564 V 35300 IS12 GOLD131070       # DAB+ RAI Test
+5.0W 12564 V 35300 IS21 GOLD131070       # MEDIADAB
+
+# ---- 0.8W Thor ----
+0.8W 11049 V 3500                        # Siminn (radio IP; ACM/VCM: forse non aggancia)
+# 0.8W 10716 V 5400 IS171                # NRK: BBframe, su Enigma2 non si riceve
+
+# ---- 7.0E Eutelsat 7B/7C ----
+7.0E 12554 V 1303                        # Polskie Radio (6 radio IP)
+7.0E 12567 V 17015                       # 15 ensemble tedeschi (EDI)
+
+# ---- 9.0E Eutelsat 9B ----
+9.0E 11727 V 30000                       # DAB Italia, EuroDAB Italia (ETI-NI)
+9.0E 12092 H 27500                       # D1, D1 Scotland, SDL (ETI-NA)
+
+# ---- 10.0E Eutelsat 10B ----
+10.0E 11221 V 24760                      # Salisbury (EDI via TS)
+
+# ---- 19.2E Astra 1 ----
+19.2E 11604 V 2200                       # WDR NRW, WDR Regional (EDI)
+19.2E 12460 H 27500                      # DR Deutschland, Antenne DE (EDI)
+
+# ---- 23.5E Astra 3 ----
+23.5E 12168 V 27500                      # DR Deutschland, Antenne DE (EDI)
+
+# ---- 28.2E Astra 2 ----
+28.2E 11425 H 27500                      # BBC, D1, SDL (ETI-NA)
+
+# ---- 39.0E Hellas Sat ----
+39.0E 12242 H 13380                      # ERT (ETI-NI)
+
+# ---- 62.0E Intelsat 902 ----
+62.0E 11595 H 1160                        # Radio (3 radio IP)

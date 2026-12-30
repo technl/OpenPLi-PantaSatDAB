@@ -1,0 +1,184 @@
+{
+ "format": 1,
+ "transponder": {
+  "sat": "5.0W",
+  "freq": 12564,
+  "pol": "V-IS21"
+ },
+ "created": "2026-11-11 23:04:04",
+ "updated": "2026-11-11 23:04:04",
+ "source": "scan",
+ "mpe_pids": [],
+ "ensembles": [
+  {
+   "dest": "pid:1002",
+   "pid": 1002,
+   "label": "MEDIADAB",
+   "eid": "5050",
+   "services": [
+    {
+     "name": "'R.BRUNO",
+     "sid": "524D",
+     "subch": 13,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "*RVS*",
+     "sid": "50F1",
+     "subch": 19,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-4A"
+    },
+    {
+     "name": ".SYSTEM.",
+     "sid": "5A83",
+     "subch": 3,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "3NGINE RADIO",
+     "sid": "5009",
+     "subch": 23,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "70-80.it",
+     "sid": "501D",
+     "subch": 8,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "CUSANO",
+     "sid": "5212",
+     "subch": 25,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "GIORNALE RADIO",
+     "sid": "5171",
+     "subch": 2,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "GR NEWS",
+     "sid": "5175",
+     "subch": 27,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "LIFEGATE",
+     "sid": "5249",
+     "subch": 18,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-4A"
+    },
+    {
+     "name": "MANILA",
+     "sid": "5B65",
+     "subch": 22,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "MC2",
+     "sid": "529E",
+     "subch": 15,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Parole di Vita",
+     "sid": "52D1",
+     "subch": 28,
+     "kind": "DAB+",
+     "kbps": 32,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Q8 Radio",
+     "sid": "529C",
+     "subch": 21,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "R Buon Consiglio",
+     "sid": "5263",
+     "subch": 4,
+     "kind": "DAB+",
+     "kbps": 32,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "RADIO A",
+     "sid": "5982",
+     "subch": 5,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "RADIO ROCK",
+     "sid": "5223",
+     "subch": 7,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "RADIO SANREMO",
+     "sid": "9880",
+     "subch": 31,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-4A"
+    },
+    {
+     "name": "RADIO SUNBEAT",
+     "sid": "5FE6",
+     "subch": 11,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Radio104",
+     "sid": "5E5E",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "ROMANTICA RADIO",
+     "sid": "53B0",
+     "subch": 16,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-4A"
+    }
+   ],
+   "eti": "na:0"
+  }
+ ],
+ "sref": "1:0:1:DAB:16:DAB:DDEB114:0:0:0:"
+}

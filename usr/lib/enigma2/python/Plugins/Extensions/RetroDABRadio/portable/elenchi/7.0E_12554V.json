@@ -1,0 +1,89 @@
+{
+ "format": 1,
+ "transponder": {
+  "sat": "7.0E",
+  "freq": 12554,
+  "pol": "V"
+ },
+ "created": "2026-11-13 01:27:46",
+ "updated": "2026-11-13 01:27:46",
+ "source": "radio_ip.txt",
+ "mpe_pids": [
+  2010,
+  2020,
+  2030,
+  2040,
+  2050,
+  2060
+ ],
+ "ensembles": [
+  {
+   "dest": "ip-radio",
+   "pid": 2010,
+   "label": "IP radio (MPE)",
+   "eid": null,
+   "services": [
+    {
+     "name": "Polskie Radio Jedynka",
+     "sid": null,
+     "subch": null,
+     "kind": "AAC",
+     "kbps": null,
+     "prot": "IP (MPE)",
+     "src": "230.0.0.10:10010",
+     "pid": 2010
+    },
+    {
+     "name": "Polskie Radio Dwojka",
+     "sid": null,
+     "subch": null,
+     "kind": "AAC",
+     "kbps": null,
+     "prot": "IP (MPE)",
+     "src": "230.0.0.20:10020",
+     "pid": 2020
+    },
+    {
+     "name": "Polskie Radio Trojka",
+     "sid": null,
+     "subch": null,
+     "kind": "AAC",
+     "kbps": null,
+     "prot": "IP (MPE)",
+     "src": "230.0.0.30:10030",
+     "pid": 2030
+    },
+    {
+     "name": "Polskie Radio 24",
+     "sid": null,
+     "subch": null,
+     "kind": "AAC",
+     "kbps": null,
+     "prot": "IP (MPE)",
+     "src": "230.0.0.40:10040",
+     "pid": 2040
+    },
+    {
+     "name": "Radio Polonia",
+     "sid": null,
+     "subch": null,
+     "kind": "AAC",
+     "kbps": null,
+     "prot": "IP (MPE)",
+     "src": "230.0.0.50:10050",
+     "pid": 2050
+    },
+    {
+     "name": "Polskie Radio Jedynka AM",
+     "sid": null,
+     "subch": null,
+     "kind": "AAC",
+     "kbps": null,
+     "prot": "IP (MPE)",
+     "src": "230.0.0.60:10060",
+     "pid": 2060
+    }
+   ]
+  }
+ ]
+}

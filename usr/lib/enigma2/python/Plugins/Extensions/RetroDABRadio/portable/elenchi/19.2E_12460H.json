@@ -1,0 +1,270 @@
+{
+ "format": 1,
+ "transponder": {
+  "sat": "19.2E",
+  "freq": 12460,
+  "pol": "H"
+ },
+ "created": "2026-11-11 22:14:30",
+ "updated": "2026-11-11 22:22:47",
+ "source": "scan",
+ "mpe_pids": [],
+ "ensembles": [
+  {
+   "dest": "239.128.43.43:50043",
+   "pid": 4121,
+   "label": "DR Deutschland",
+   "eid": "10BC",
+   "services": [
+    {
+     "name": "Absolut relax",
+     "sid": "17FA",
+     "subch": 3,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "ASA DE",
+     "sid": "10C4",
+     "subch": 1,
+     "kind": "DAB+",
+     "kbps": 32,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "Dlf",
+     "sid": "D210",
+     "subch": 10,
+     "kind": "DAB+",
+     "kbps": 104,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "Dlf Kultur",
+     "sid": "D220",
+     "subch": 11,
+     "kind": "DAB+",
+     "kbps": 104,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "Dlf Nova",
+     "sid": "D230",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 104,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "DRadio DokDeb",
+     "sid": "D240",
+     "subch": 13,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "ENERGY",
+     "sid": "1A45",
+     "subch": 4,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "ERF Plus",
+     "sid": "1A64",
+     "subch": 2,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "KLASSIK RADIO",
+     "sid": "D75B",
+     "subch": 6,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "RADIO BOB!",
+     "sid": "15DD",
+     "subch": 22,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "radio horeb",
+     "sid": "D01C",
+     "subch": 5,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "SCHLAGERPARADIES",
+     "sid": "10C3",
+     "subch": 20,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-2B"
+    },
+    {
+     "name": "Schwarzwaldradio",
+     "sid": "100D",
+     "subch": 7,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-2B"
+    },
+    {
+     "name": "SUNSHINE LIVE",
+     "sid": "15DC",
+     "subch": 21,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    }
+   ]
+  },
+  {
+   "dest": "239.128.72.10:50010",
+   "pid": 4122,
+   "label": "Antenne DE",
+   "eid": "11F7",
+   "services": [
+    {
+     "name": "8090er OLDIE ANT",
+     "sid": "121D",
+     "subch": 3,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "80s80s",
+     "sid": "1057",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "90s90s",
+     "sid": "12E9",
+     "subch": 16,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Absolut BELLA",
+     "sid": "1219",
+     "subch": 9,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Absolut CLASSICS",
+     "sid": "121A",
+     "subch": 10,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Absolut GERMANY",
+     "sid": "121C",
+     "subch": 18,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Absolut HOT",
+     "sid": "DC1A",
+     "subch": 7,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Absolut TOP 2000",
+     "sid": "1218",
+     "subch": 8,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "AIDAradio",
+     "sid": "1259",
+     "subch": 17,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "BALLERMANN RADIO",
+     "sid": "12C8",
+     "subch": 11,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Beats Radio",
+     "sid": "1258",
+     "subch": 14,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Brillux Radio",
+     "sid": "1299",
+     "subch": 15,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "NOSTALGIE",
+     "sid": "122A",
+     "subch": 13,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "ROCK ANTENNE",
+     "sid": "121B",
+     "subch": 1,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "RTL RADIO",
+     "sid": "1229",
+     "subch": 4,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "TOGGO Radio",
+     "sid": "1298",
+     "subch": 5,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-3A"
+    }
+   ]
+  }
+ ]
+}

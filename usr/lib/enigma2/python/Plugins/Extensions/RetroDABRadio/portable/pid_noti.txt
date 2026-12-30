@@ -1,0 +1,64 @@
+# =====================================================================================================
+# PantaSat DAB - pid_noti.txt
+# EN: Known DAB PIDs for the automatic scan (plugin GREEN button > "Auto").
+#     Used only for PIDs that the channel tables (PMT) do not declare, e.g. ERT 1010 (39.0E)
+#     and WDR 3000 (19.2E 11604 V). All the other DAB PIDs are found automatically.
+#     One PID per line, text after # is a note. Read at every scan: no restart needed.
+#     MPE (IP) radios do not need to be here: they come from radio_ip.txt.
+#     If Auto finds nothing, use GREEN > "Manual PID" and type the PID.
+# IT: PID DAB noti per la ricerca automatica (tasto VERDE > "Auto").
+#     Si usano solo per i PID che le tabelle del canale (PMT) non dichiarano, es. ERT 1010 (39.0E)
+#     e WDR 3000 (19.2E 11604 V). Tutti gli altri PID DAB il plugin li trova da solo.
+#     Un PID per riga, dopo # una nota. Letto a ogni scansione: non serve riavviare.
+#     Le radio MPE (IP) non servono qui: vengono da radio_ip.txt.
+#     Se Auto non trova niente: VERDE > "Manual PID" e si scrive il PID.
+# =====================================================================================================
+
+# ---- 30.0W Hispasat (radio IP, non DAB) ----
+1001   # 12530 V Media Capital / 12520 V SAPO
+1002   # 12530 V Media Capital / 12520 V SAPO
+1003   # 12530 V Media Capital / 12520 V SAPO
+1004   # 12530 V Media Capital
+1005   # 12530 V Media Capital
+
+# ---- 5.0W Eutelsat 5 West B ----
+301    # 11460.8 H - Metropolitain 1 + 2 (EDI)
+1000   # 12564 V IS11 - RAI DAB+ (ETI-NA)
+# 1001 = IS12 RAI Test; 1002 = IS21 MEDIADAB (beide PIDs al actief hierboven)
+
+# ---- 0.8W Thor ----
+270    # 10716 V MIS 171 - NRK (DAB, BBframe: su Enigma2 forse no)
+
+# ---- 7.0E Eutelsat 7B/7C ----
+101    # 12567 V - 15 ensemble tedeschi (DAB)
+2010   # 12554 V - Polskie Radio Jedynka (radio IP)
+2020   # 12554 V - Polskie Radio Dwojka (radio IP)
+2030   # 12554 V - Polskie Radio Trojka (radio IP)
+2040   # 12554 V - Polskie Radio 24 (radio IP)
+2050   # 12554 V - Radio Polonia (radio IP)
+2060   # 12554 V - Polskie Radio Jedynka AM (radio IP)
+
+# ---- 10.0E Eutelsat 10B ----
+701    # 11221 V - Salisbury
+
+# ---- 13.0E Hot Bird ----
+# RFI REGIONS / Paris: SID 13132 / 13134; audio-PIDs 1603 / 1607.
+# Geen ETI/EDI-bevestiging; daarom geen actieve bekende DAB-PIDs.
+
+# ---- 19.2E Astra 1 ----
+3000   # 11604 V - WDR (DAB)
+4121   # 12460 H - DR Deutschland (DAB)
+4122   # 12460 H - Antenne DE (DAB)
+
+# ---- 23.5E Astra 3 ----
+4121   # 12168 V - DR Deutschland (DAB)
+4122   # 12168 V - Antenne DE (DAB)
+
+# ---- 28.2E Astra 2 (ETI-NA) ----
+1061   # 11426.5 H - BBC National DAB
+1062   # 11426.5 H - D1 National
+1063   # 11426.5 H - SDL National
+1065   # 11426.5 H - D1 Scotland
+
+# ---- 39.0E Hellas Sat ----
+1010   # 12242 H - ERT (ETI-NI, NON dichiarato nelle PMT)

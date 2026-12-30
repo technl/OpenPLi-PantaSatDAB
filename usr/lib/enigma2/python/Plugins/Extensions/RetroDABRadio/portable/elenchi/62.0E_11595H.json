@@ -1,0 +1,56 @@
+{
+ "format": 1,
+ "transponder": {
+  "sat": "62.0E",
+  "freq": 11595,
+  "pol": "H"
+ },
+ "created": "2026-11-12 23:31:05",
+ "updated": "2026-11-13 01:27:46",
+ "source": "radio_ip.txt",
+ "mpe_pids": [
+  1001,
+  1002,
+  1003
+ ],
+ "ensembles": [
+  {
+   "dest": "ip-radio",
+   "pid": 1001,
+   "label": "IP radio (MPE)",
+   "eid": null,
+   "services": [
+    {
+     "name": "MagicFM",
+     "sid": null,
+     "subch": null,
+     "kind": "AAC",
+     "kbps": null,
+     "prot": "IP (MPE)",
+     "src": "230.0.0.1:10001",
+     "pid": 1001
+    },
+    {
+     "name": "RockFM",
+     "sid": null,
+     "subch": null,
+     "kind": "AAC",
+     "kbps": null,
+     "prot": "IP (MPE)",
+     "src": "230.0.0.2:10002",
+     "pid": 1002
+    },
+    {
+     "name": "KissFM",
+     "sid": null,
+     "subch": null,
+     "kind": "AAC",
+     "kbps": null,
+     "prot": "IP (MPE)",
+     "src": "230.0.0.3:10003",
+     "pid": 1003
+    }
+   ]
+  }
+ ]
+}

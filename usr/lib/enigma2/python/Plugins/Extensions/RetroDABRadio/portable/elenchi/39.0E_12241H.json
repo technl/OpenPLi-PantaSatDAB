@@ -1,0 +1,135 @@
+{
+ "format": 1,
+ "transponder": {
+  "sat": "39.0E",
+  "freq": 12241,
+  "pol": "H"
+ },
+ "created": "2026-11-12 00:37:53",
+ "updated": "2026-11-12 00:46:43",
+ "source": "scan",
+ "mpe_pids": [],
+ "ensembles": [
+  {
+   "dest": "pid:1010",
+   "pid": 1010,
+   "label": "ERT DAB",
+   "eid": "E000",
+   "services": [
+    {
+     "name": "2o Paradosiaka",
+     "sid": "120B",
+     "subch": 11,
+     "kind": "DAB+",
+     "kbps": 56,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "3o Maestro",
+     "sid": "120A",
+     "subch": 10,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "958 DAB",
+     "sid": "1332",
+     "subch": 13,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Deftero 103,7",
+     "sid": "1202",
+     "subch": 2,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "DefteroLaika",
+     "sid": "1209",
+     "subch": 9,
+     "kind": "DAB+",
+     "kbps": 56,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "Era Sport",
+     "sid": "1204",
+     "subch": 4,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "Ert News Radio",
+     "sid": "1201",
+     "subch": 1,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "Kosmos",
+     "sid": "1205",
+     "subch": 5,
+     "kind": "DAB+",
+     "kbps": 72,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "Kosmos-Jazz",
+     "sid": "1208",
+     "subch": 8,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "Radio 80s",
+     "sid": "120C",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "Trito",
+     "sid": "1203",
+     "subch": 3,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "Vintage Radio",
+     "sid": "120D",
+     "subch": 14,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "Voice Of Greece",
+     "sid": "1206",
+     "subch": 6,
+     "kind": "DAB+",
+     "kbps": 56,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Zeppelin",
+     "sid": "1207",
+     "subch": 7,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-2A"
+    }
+   ],
+   "eti": "ni:0"
+  }
+ ]
+}

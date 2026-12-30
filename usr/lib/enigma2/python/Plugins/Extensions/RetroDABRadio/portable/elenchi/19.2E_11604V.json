@@ -1,0 +1,206 @@
+{
+ "format": 1,
+ "transponder": {
+  "sat": "19.2E",
+  "freq": 11604,
+  "pol": "V"
+ },
+ "created": "2026-11-12 00:32:58",
+ "updated": "2026-11-12 00:32:58",
+ "source": "scan",
+ "mpe_pids": [],
+ "ensembles": [
+  {
+   "dest": "228.10.1.5:10010",
+   "pid": 3000,
+   "label": "WDR NRW",
+   "eid": "10EC",
+   "services": [
+    {
+     "name": "1LIVE",
+     "sid": "D391",
+     "subch": 1,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "1LIVE diGGi",
+     "sid": "DF91",
+     "subch": 3,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "WDR 2 OWL",
+     "sid": "D592",
+     "subch": 9,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "WDR 2 RHEIN-RUHR",
+     "sid": "D792",
+     "subch": 8,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "WDR 2 SÜDWESTF",
+     "sid": "DB92",
+     "subch": 10,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "WDR 3",
+     "sid": "D393",
+     "subch": 7,
+     "kind": "DAB+",
+     "kbps": 120,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "WDR 4 OWL",
+     "sid": "D594",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "WDR 4 RHEIN-RUHR",
+     "sid": "D794",
+     "subch": 11,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "WDR 4 SÜDWESTF",
+     "sid": "DB94",
+     "subch": 13,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "WDR 5",
+     "sid": "D395",
+     "subch": 4,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "WDR Event",
+     "sid": "DF96",
+     "subch": 6,
+     "kind": "DAB+",
+     "kbps": 56,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "WDR Maus",
+     "sid": "DF95",
+     "subch": 2,
+     "kind": "DAB+",
+     "kbps": 80,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "WDRcosmo",
+     "sid": "D496",
+     "subch": 5,
+     "kind": "DAB+",
+     "kbps": 80,
+     "prot": "EEP-3A"
+    }
+   ]
+  },
+  {
+   "dest": "228.10.2.5:10010",
+   "pid": 3000,
+   "label": "WDR Regional",
+   "eid": "10FA",
+   "services": [
+    {
+     "name": "WDR 2 AACHEN",
+     "sid": "D492",
+     "subch": 3,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "WDR 2 BERG.-LAND",
+     "sid": "DC92",
+     "subch": 4,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "WDR 2 MÜNSTERL",
+     "sid": "DA92",
+     "subch": 5,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "WDR 2 RHEINLAND",
+     "sid": "D992",
+     "subch": 1,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "WDR 2 RUHRGEBIET",
+     "sid": "D692",
+     "subch": 2,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "WDR 4 AACHEN",
+     "sid": "D494",
+     "subch": 6,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "WDR 4 MÜNSTERL",
+     "sid": "DA94",
+     "subch": 8,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "WDR 4 RHEINLAND",
+     "sid": "D994",
+     "subch": 7,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-2A"
+    },
+    {
+     "name": "WDR 4 RUHRGEBIET",
+     "sid": "D694",
+     "subch": 9,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-2A"
+    }
+   ]
+  }
+ ]
+}

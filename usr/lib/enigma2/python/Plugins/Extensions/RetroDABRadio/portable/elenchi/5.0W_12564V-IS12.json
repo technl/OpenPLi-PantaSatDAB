@@ -1,0 +1,271 @@
+{
+ "format": 1,
+ "transponder": {
+  "sat": "5.0W",
+  "freq": 12564,
+  "pol": "V-IS12"
+ },
+ "created": "2026-11-11 23:02:31",
+ "updated": "2026-11-11 23:02:31",
+ "source": "scan",
+ "mpe_pids": [],
+ "ensembles": [
+  {
+   "dest": "pid:1001",
+   "pid": 1001,
+   "label": "DAB+ RAI Test",
+   "eid": "5DAB",
+   "services": [
+    {
+     "name": "No Name Radio",
+     "sid": "520A",
+     "subch": 11,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai GrParlamento",
+     "sid": "5206",
+     "subch": 3,
+     "kind": "DAB+",
+     "kbps": 56,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Isoradio",
+     "sid": "5209",
+     "subch": 4,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai R Classica",
+     "sid": "5205",
+     "subch": 6,
+     "kind": "DAB+",
+     "kbps": 104,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai R Techete'",
+     "sid": "52F1",
+     "subch": 8,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio Kids",
+     "sid": "52F3",
+     "subch": 10,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 ABR",
+     "sid": "528E",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 BAS",
+     "sid": "521E",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 CAL",
+     "sid": "52FD",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 CAM",
+     "sid": "526E",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 EMR",
+     "sid": "52EE",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 FVG",
+     "sid": "52CE",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 LAZ",
+     "sid": "5201",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 LIG",
+     "sid": "526F",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 LOM",
+     "sid": "52FC",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 MAR",
+     "sid": "524F",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 MOL",
+     "sid": "52BF",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 PIE",
+     "sid": "523F",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 PUG",
+     "sid": "52CF",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 SAR",
+     "sid": "525F",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 SIC",
+     "sid": "52AF",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 Sport",
+     "sid": "520F",
+     "subch": 7,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 TAA",
+     "sid": "5401",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 TOS",
+     "sid": "527F",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 UMB",
+     "sid": "527E",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 VDA",
+     "sid": "523E",
+     "subch": 13,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio1 VEN",
+     "sid": "52DE",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio2",
+     "sid": "5202",
+     "subch": 1,
+     "kind": "DAB+",
+     "kbps": 104,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Rai Radio3",
+     "sid": "5203",
+     "subch": 2,
+     "kind": "DAB+",
+     "kbps": 104,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "RaiR Live Napoli",
+     "sid": "52F2",
+     "subch": 9,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "RaiTuttaItaliana",
+     "sid": "5207",
+     "subch": 5,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    }
+   ],
+   "eti": "na:0"
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "format": 1,
+ "transponder": {
+  "sat": "5.0W",
+  "freq": 11460,
+  "pol": "H"
+ },
+ "created": "2026-11-11 23:09:22",
+ "updated": "2026-11-11 23:09:22",
+ "source": "scan",
+ "mpe_pids": [],
+ "ensembles": [
+  {
+   "dest": "239.0.1.11:5001",
+   "pid": 301,
+   "label": "Métropolitain 1",
+   "eid": "F043",
+   "services": [
+    {
+     "name": "AIRZEN RADIO",
+     "sid": "F2FE",
+     "subch": 10,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "CHERIE FM",
+     "sid": "F2F9",
+     "subch": 5,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "FUN RADIO DAB+",
+     "sid": "F2F7",
+     "subch": 3,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "LATINA dab+",
+     "sid": "F21C",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "M RADIO",
+     "sid": "F225",
+     "subch": 13,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "NOSTALGIE",
+     "sid": "F2FA",
+     "subch": 7,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "NOSTALGIE 60/70",
+     "sid": "F24E",
+     "subch": 9,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "NRJ",
+     "sid": "F2F8",
+     "subch": 4,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "RADIO CLASSIQUE",
+     "sid": "F221",
+     "subch": 11,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "RIRE ET CHANSONS",
+     "sid": "F226",
+     "subch": 6,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "RTL",
+     "sid": "F211",
+     "subch": 1,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "RTL2 DAB+",
+     "sid": "F2F6",
+     "subch": 2,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "SKYROCK",
+     "sid": "F214",
+     "subch": 8,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    }
+   ]
+  },
+  {
+   "dest": "239.0.1.12:5002",
+   "pid": 301,
+   "label": "Métropolitain 2",
+   "eid": "F044",
+   "services": [
+    {
+     "name": "BFM BUSINESS",
+     "sid": "F227",
+     "subch": 2,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "BFM RADIO",
+     "sid": "F2FD",
+     "subch": 3,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "EUROPE 1 DAB+",
+     "sid": "F213",
+     "subch": 4,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "EUROPE 2 DAB+",
+     "sid": "F20E",
+     "subch": 6,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "FIP",
+     "sid": "F204",
+     "subch": 9,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "FRANCE CULTURE",
+     "sid": "F202",
+     "subch": 10,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "FRANCE INFO",
+     "sid": "F206",
+     "subch": 7,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "FRANCE INTER",
+     "sid": "F201",
+     "subch": 8,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "FRANCE MUSIQUE",
+     "sid": "F203",
+     "subch": 11,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "KTO Radio",
+     "sid": "F20F",
+     "subch": 13,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "MON PETIT INTER",
+     "sid": "F24F",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "RFM DAB+",
+     "sid": "F20D",
+     "subch": 5,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "RMC",
+     "sid": "F216",
+     "subch": 1,
+     "kind": "DAB+",
+     "kbps": 88,
+     "prot": "EEP-3A"
+    }
+   ]
+  }
+ ]
+}

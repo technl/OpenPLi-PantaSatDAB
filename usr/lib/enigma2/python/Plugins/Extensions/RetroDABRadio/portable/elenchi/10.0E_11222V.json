@@ -1,0 +1,193 @@
+{
+ "format": 1,
+ "transponder": {
+  "sat": "10.0E",
+  "freq": 11222,
+  "pol": "V"
+ },
+ "created": "2026-11-11 23:24:54",
+ "updated": "2026-11-11 23:24:54",
+ "source": "scan",
+ "mpe_pids": [
+  701
+ ],
+ "ensembles": [
+  {
+   "dest": "239.232.1.201:2048",
+   "pid": 701,
+   "label": "Salisbury",
+   "eid": "C1D8",
+   "services": [
+    {
+     "name": "Angel Vintage",
+     "sid": "CDC2",
+     "subch": 5,
+     "kind": "DAB+",
+     "kbps": 32,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "AspenWaite Radio",
+     "sid": "CCEA",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 24,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "BBC Radio Wilts",
+     "sid": "CC32",
+     "subch": 24,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "BFBS Beats",
+     "sid": "CED6",
+     "subch": 2,
+     "kind": "DAB+",
+     "kbps": 32,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "BFBS BestBritish",
+     "sid": "C9C4",
+     "subch": 13,
+     "kind": "DAB+",
+     "kbps": 32,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "BFBS Edge",
+     "sid": "C4F1",
+     "subch": 4,
+     "kind": "DAB+",
+     "kbps": 32,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "BFBS Gurkha",
+     "sid": "C2FC",
+     "subch": 3,
+     "kind": "DAB+",
+     "kbps": 32,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "BFBS Rewind",
+     "sid": "C9C5",
+     "subch": 18,
+     "kind": "DAB+",
+     "kbps": 32,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "BFBS Salisbury",
+     "sid": "C991",
+     "subch": 1,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Grt Hits S'bury",
+     "sid": "C5F4",
+     "subch": 7,
+     "kind": "DAB",
+     "kbps": 80,
+     "prot": "UEP #21"
+    },
+    {
+     "name": "Nation 00s",
+     "sid": "C2FD",
+     "subch": 14,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Nation 60s",
+     "sid": "CCF1",
+     "subch": 20,
+     "kind": "DAB+",
+     "kbps": 32,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Nation 70s",
+     "sid": "C2ED",
+     "subch": 15,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Nation 80s",
+     "sid": "C2EF",
+     "subch": 16,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Nation 90s",
+     "sid": "C2FA",
+     "subch": 17,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Nation Dance",
+     "sid": "C2E7",
+     "subch": 22,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Nation Easy",
+     "sid": "CBF2",
+     "subch": 19,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Nation Love",
+     "sid": "C2EC",
+     "subch": 23,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Nation Rocks",
+     "sid": "C2FB",
+     "subch": 21,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Nation South",
+     "sid": "C485",
+     "subch": 11,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Salisbury Radio",
+     "sid": "C2C1",
+     "subch": 6,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    }
+   ],
+   "via": "ts"
+  }
+ ]
+}

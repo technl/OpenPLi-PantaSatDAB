@@ -1,0 +1,336 @@
+{
+ "format": 1,
+ "transponder": {
+  "sat": "9.0E",
+  "freq": 11727,
+  "pol": "V"
+ },
+ "created": "2026-11-11 22:38:30",
+ "updated": "2026-11-11 22:38:30",
+ "source": "scan",
+ "mpe_pids": [],
+ "ensembles": [
+  {
+   "dest": "pid:7031",
+   "pid": 7031,
+   "label": "DAB Italia",
+   "eid": "5009",
+   "services": [
+    {
+     "name": "* RDS *",
+     "sid": "5264",
+     "subch": 8,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "* RDS * Relax",
+     "sid": "5281",
+     "subch": 14,
+     "kind": "DAB+",
+     "kbps": 32,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "105 DAB",
+     "sid": "5286",
+     "subch": 11,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "ACI Radio",
+     "sid": "5227",
+     "subch": 10,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Capital",
+     "sid": "5219",
+     "subch": 5,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Capital Funky",
+     "sid": "5285",
+     "subch": 15,
+     "kind": "DAB+",
+     "kbps": 32,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Deejay",
+     "sid": "5214",
+     "subch": 3,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Deejay 30 Songs",
+     "sid": "5283",
+     "subch": 18,
+     "kind": "DAB+",
+     "kbps": 32,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "M DUE O",
+     "sid": "5233",
+     "subch": 6,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "M DUE O DANCE",
+     "sid": "5287",
+     "subch": 16,
+     "kind": "DAB+",
+     "kbps": 32,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "R101",
+     "sid": "5215",
+     "subch": 4,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Radio 24",
+     "sid": "5245",
+     "subch": 7,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Radio 24 +1",
+     "sid": "5282",
+     "subch": 17,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Radio Maria",
+     "sid": "51CC",
+     "subch": 1,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Radio Radicale",
+     "sid": "5210",
+     "subch": 2,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Radio TV Serie A",
+     "sid": "5228",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Radio Vaticana",
+     "sid": "410E",
+     "subch": 9,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "RMALB.IA",
+     "sid": "52CC",
+     "subch": 13,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "RR News",
+     "sid": "5284",
+     "subch": 19,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    }
+   ],
+   "eti": "ni:0"
+  },
+  {
+   "dest": "pid:7131",
+   "pid": 7131,
+   "label": "#EuroDab Italia",
+   "eid": "5003",
+   "services": [
+    {
+     "name": "#RadioFreccia",
+     "sid": "5293",
+     "subch": 1,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "#RadioZeta",
+     "sid": "5299",
+     "subch": 2,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "#RTL 102.5",
+     "sid": "5218",
+     "subch": 0,
+     "kind": "DAB+",
+     "kbps": 96,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "#RTL 102.5 b&s",
+     "sid": "5296",
+     "subch": 4,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "#RTL 102.5 best",
+     "sid": "5298",
+     "subch": 3,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "#RTL 102.5 disco",
+     "sid": "52EF",
+     "subch": 9,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "#RTL102.5 napulè",
+     "sid": "529F",
+     "subch": 8,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "#RTL102.5traffic",
+     "sid": "5294",
+     "subch": 6,
+     "kind": "DAB+",
+     "kbps": 56,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "#RTL1025caliente",
+     "sid": "5297",
+     "subch": 5,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "105",
+     "sid": "5211",
+     "subch": 23,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "105HITS",
+     "sid": "5FEE",
+     "subch": 20,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-3B"
+    },
+    {
+     "name": "BBC WorldService",
+     "sid": "C238",
+     "subch": 7,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "inBlu 2000",
+     "sid": "5126",
+     "subch": 21,
+     "kind": "DAB+",
+     "kbps": 32,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "KISSKISS",
+     "sid": "5225",
+     "subch": 12,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Radio Italia SMI",
+     "sid": "5220",
+     "subch": 10,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "Radio Libertà",
+     "sid": "5276",
+     "subch": 17,
+     "kind": "DAB+",
+     "kbps": 32,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "RadioItaliaLive",
+     "sid": "5221",
+     "subch": 11,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    },
+    {
+     "name": "RMC",
+     "sid": "5213",
+     "subch": 18,
+     "kind": "DAB+",
+     "kbps": 64,
+     "prot": "EEP-3B"
+    },
+    {
+     "name": "Virgin Radio",
+     "sid": "5241",
+     "subch": 19,
+     "kind": "DAB+",
+     "kbps": 48,
+     "prot": "EEP-3A"
+    }
+   ],
+   "eti": "ni:0"
+  }
+ ]
+}

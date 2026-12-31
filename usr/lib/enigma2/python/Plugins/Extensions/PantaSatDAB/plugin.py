@@ -123,7 +123,7 @@ def _sh(c):
 def senza_dvbnet():
     """True se l'immagine non ha DVB-NET (es. SF4008 con SatDreamGR o TNAP): niente /dev/dvb/adapter0/net0.
     Allora tutti gli EDI passano dal ponte (ponte_demux.py legge il PID dal demux), come le radio MPE."""
-    return not os.path.exists(NET_DEV)
+    return True
 
 
 def interfacce_dvb():

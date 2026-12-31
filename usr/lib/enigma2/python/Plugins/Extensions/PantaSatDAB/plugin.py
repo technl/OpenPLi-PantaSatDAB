@@ -120,6 +120,12 @@ def _sh(c):
     subprocess.call(c, shell=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
 
+def senza_dvbnet():
+    """True se l'immagine non ha DVB-NET (es. SF4008 con SatDreamGR o TNAP): niente /dev/dvb/adapter0/net0.
+    Allora tutti gli EDI passano dal ponte (ponte_demux.py legge il PID dal demux), come le radio MPE."""
+    return not os.path.exists(NET_DEV)
+
+
 def interfacce_dvb():
     try:
         return sorted(n for n in os.listdir("/sys/class/net") if n.startswith("dvb"))
@@ -341,6 +347,11 @@ def modo_dabplus():
         solo_lc = loas and _AUDIO.get("solo_lc", False)
         if (solo_lc or not loas) and not _gst_ha("avdec_aac_latm") and os.path.exists("/usr/lib/libfaad.so.2"):
             modo = "faad"
+        # prova: il file 'forza_faad' nella cartella del plugin usa FAAD2 anche dove andrebbe la strada normale
+        if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "forza_faad")) and \
+                os.path.exists("/usr/lib/libfaad.so.2"):
+            modo = "faad"
+            log("audio DAB+: FAAD2 forzato dal file 'forza_faad' (prova)")
         _AUDIO["modo"] = modo
         log("audio DAB+: %s" % modo)
     return _AUDIO["modo"]
@@ -545,7 +556,7 @@ class AscoltoSfondo:
             ip_radio = e.get("dest") == "ip-radio"            # radio IP (AAC in MPE): ogni radio ha il suo PID
             pid = int((s.get("pid") if ip_radio else None) or e.get("pid") or 101)
             eti = str(e.get("dest", "")).startswith("pid:")   # ETI nel PID: ponte demux -> UDP, niente DVB-NET
-            via_ts = eti or ip_radio or e.get("via") == "ts"
+            via_ts = eti or ip_radio or e.get("via") == "ts" or senza_dvbnet()
             tp = ":".join(sref.split(":")[4:7])
             if via_ts:
                 if interfacce_dvb():
@@ -1367,7 +1378,7 @@ class PantaSatDAB(Screen):
             ip_radio = e.get("dest") == "ip-radio"            # radio IP (AAC in MPE): ogni radio ha il suo PID
             pid = int((s.get("pid") if ip_radio else None) or e.get("pid") or 101)
             eti = str(e.get("dest", "")).startswith("pid:")   # ETI nel PID: ponte demux -> UDP, niente DVB-NET
-            via_ts = eti or ip_radio or e.get("via") == "ts"  # anche gli EDI che DVB-NET scarta
+            via_ts = eti or ip_radio or e.get("via") == "ts" or senza_dvbnet()   # anche gli EDI che DVB-NET scarta
             if via_ts:
                 if interfacce_dvb():
                     dvbnet_pulisci()
@@ -1600,6 +1611,8 @@ class PantaSatDAB(Screen):
     def avvia_scansione(self, pid, unisci=False, eti=None, ponte=False):
         """Fase 2-3: DVB-NET sul PID trovato e scansione degli ensemble (unisci = PID successivi)."""
         sat, freq, pol, sref = self.scan_info
+        if senza_dvbnet():
+            ponte = True                                  # immagine senza DVB-NET: scansione col ponte
         try:
             dvbnet_pulisci()
             if eti or ponte:                              # ETI / riserva: niente DVB-NET, ci pensa ponte_demux.py

@@ -583,6 +583,8 @@ class RicevitoreServizio(de.DabReceiver):
             return
         try:
             if self.wav is not None:                      # PCM da FAAD2 -> WAV
+                if not self.wav.started and "v2" in (getattr(self.audio, "info", None) or ""):
+                    self.wav.prebuf = 1.5                 # [PantaSat] riserva di audio solo per le HE-AAC v2
                 self.audio_bytes += self.wav.write(data, self.audio.pcm_sr, self.audio.pcm_ch)
                 cb = getattr(self, "vu_cb", None)
                 if cb is not None and time.time() - getattr(self, "t_vu", 0.0) >= 0.12:

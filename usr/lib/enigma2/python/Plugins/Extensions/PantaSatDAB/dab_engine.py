@@ -535,6 +535,12 @@ class FaadDecoder(object):
         self.h = self.lib.NeAACDecOpen()
         sr, ch = ct.c_ulong(0), ct.c_ubyte(0)
         if self.lib.NeAACDecInit2(self.h, asc, len(asc), ct.byref(sr), ct.byref(ch)) < 0:
+            if not self.errors["init"]:
+                try:
+                    sys.stderr.write("[FAAD] init fallita, configurazione %s\n" % _binascii.hexlify(asc).decode())
+                    sys.stderr.flush()
+                except Exception:
+                    pass
             self.errors["init"] += 1
             return False
         self.asc = asc
@@ -552,22 +558,54 @@ class FaadDecoder(object):
         return self._ct.string_at(ptr, info.samples * 2)
 
 
+def _mono_a_stereo(pcm):
+    """PCM 16 bit mono -> stereo (ogni campione su entrambi i canali)."""
+    import array
+    a = array.array("h")
+    a.frombytes(pcm[:len(pcm) - len(pcm) % 2])
+    b = array.array("h", bytes(len(a) * 4))
+    b[0::2] = a
+    b[1::2] = a
+    return b.tobytes()
+
+
 class WavOut(object):
     """PCM -> WAV in streaming (lunghezza 'infinita'): ffplay legge frequenza e canali dall'intestazione."""
 
     def __init__(self, fh):
         self.fh = fh
         self.started = False
+        self.prebuf = 0.0                                 # [PantaSat] secondi di riserva prima di partire (HE-AAC v2)
+        self._attesa = b""
 
     def write(self, pcm, sr, ch):
         if not pcm:
             return 0
         n = 0
         if not self.started:
+            if ch not in (1, 2) or sr <= 0:
+                return 0                                  # frame senza formato valido: aspetto il prossimo
             hdr = (b"RIFF" + (0xFFFFFFFF).to_bytes(4, "little") + b"WAVEfmt " + (16).to_bytes(4, "little") +
                    (1).to_bytes(2, "little") + ch.to_bytes(2, "little") + sr.to_bytes(4, "little") +
                    (sr * ch * 2).to_bytes(4, "little") + (ch * 2).to_bytes(2, "little") + (16).to_bytes(2, "little") +
                    b"data" + (0xFFFFFFFF).to_bytes(4, "little"))
+            if self.prebuf > 0:
+                # [PantaSat] HE-AAC v2: accumulo un po' di audio prima di partire, cosi' il lettore
+                # ha una riserva e non resta a secco ogni 2 secondi (singhiozzo su OpenPLi)
+                self._attesa += pcm
+                if len(self._attesa) < int(sr * ch * 2 * self.prebuf):
+                    return 0
+                pcm, self._attesa = self._attesa, b""
+                try:
+                    sys.stderr.write("[FAAD] riserva di %.1f s pronta, parto\n" % self.prebuf)
+                    sys.stderr.flush()
+                except Exception:
+                    pass
+            try:
+                sys.stderr.write("[FAAD] uscita WAV: %d Hz, %d canali\n" % (sr, ch))
+                sys.stderr.flush()
+            except Exception:
+                pass
             self.fh.write(hdr)
             self.started = True
             n += len(hdr)
@@ -635,9 +673,21 @@ class DabPlusAudio(object):
                 if pf:
                     self.pad.push(pf)
             if self.faad is not None:                     # PCM decodificato da FAAD2
-                if self.faad.configure(asc.bytes()):
-                    out += self.faad.decode(au[:-2])
-                    self.pcm_sr, self.pcm_ch = self.faad.samplerate, self.faad.channels
+                # [PantaSat] HE-AAC v2: FAAD2 vecchi (es. 2.8.8 di OpenPLi) non accettano l'oggetto 29 (PS)
+                # nella configurazione esplicita -> init fallita, radio muta. Per il v2 uso la segnalazione
+                # implicita (solo nucleo AAC-LC, come dablin): SBR e PS li trova FAAD2 dentro i dati.
+                asc_faad = self._asc(core_sr, out_sr, 0, 0, aac_ch) if ps else asc
+                if self.faad.configure(asc_faad.bytes()):
+                    pcm = self.faad.decode(au[:-2])
+                    if pcm and self.faad.channels == 1:
+                        # [PantaSat] HE-AAC v2 (stereo parametrico): FAAD2 puo' dare frame mono e poi stereo.
+                        # Il WAV dichiara canali e frequenza una volta sola: esco SEMPRE in stereo, cosi'
+                        # l'intestazione resta valida per tutta la radio (prima: radio v2 mute su OpenPLi)
+                        pcm = _mono_a_stereo(pcm)
+                    if pcm:
+                        out += pcm
+                        self.pcm_sr = self.pcm_sr or self.faad.samplerate      # frequenza del primo frame buono
+                        self.pcm_ch = 2
             else:
                 out += self._loas(asc, au[:-2])
         self.stats["superframes"] += 1
@@ -1060,6 +1110,8 @@ class DabReceiver(object):
             if self.audio is not None and self.subch in subs:
                 data = self.audio.push(subs[self.subch])
                 if data and self.wav is not None:          # PCM da FAAD2 -> WAV
+                    if not self.wav.started and self.audio.info and "v2" in self.audio.info:
+                        self.wav.prebuf = 1.5                  # [PantaSat] riserva solo per le HE-AAC v2
                     self.audio_bytes += self.wav.write(data, self.audio.pcm_sr, self.audio.pcm_ch)
                 elif data and self.audio_fh:               # LOAS/LATM per ffmpeg
                     self.audio_fh.write(data)
